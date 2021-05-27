@@ -19,4 +19,4 @@ O modelo suporta uma forma de instanciação padrão para:
 * Strings
 * Enumerados
 
-
+# Como desenvolver plugins para o visualizador
