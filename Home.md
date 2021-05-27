@@ -3,4 +3,4 @@ Existem 3 tipos de **JSONComponent**:
 * JSONObject
 * JSONArray
 * JSONValue
-\nEstas 3 podem ser utilizadas para representar modelos de dados **JSON**
+Estas 3 podem ser utilizadas para representar modelos de dados **JSON**
