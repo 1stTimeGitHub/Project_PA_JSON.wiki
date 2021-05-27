@@ -26,4 +26,6 @@ Existem dois tipos de plugins possíveis:
 
 O visualizador apenas permite a utilização de um plugin de apresentação em simultâneo, no caso dos plugins de ação, são permitidos múltiplos em simultâneo.
 
-Para o desenvolvimento de um plugin de apresentação, a classe a ser desenvolvida deve de implementar a interface **GUISetup**
+Para o desenvolvimento de um plugin de apresentação, a classe a ser desenvolvida deve de implementar a interface **GUISetup**. As propriedades introduzidas pela interface implementada serão utilizadas pela **GUI** para apresentar a GUI. O método **setup()** é utilizado para a **GUI** injetar o **JSONComponent**, a ser visualizado, na classe e também permite que seja executada lógica necessária para o processo.
+
+Para o desenvolvimento de um plugin de ação, a classe a ser desenvolvida deve de implementar a interface **Action**
