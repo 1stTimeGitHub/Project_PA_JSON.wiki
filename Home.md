@@ -23,3 +23,7 @@ O modelo suporta uma forma de instanciação padrão para:
 Existem dois tipos de plugins possíveis:
 * Apresentação
 * Ação
+
+O visualizador apenas permite a utilização de um plugin de apresentação em simultâneo, no caso dos plugins de ação, são permitidos múltiplos em simultâneo.
+
+Para o desenvolvimento de um plugin de apresentação, a classe a ser desenvolvida deve de implementar a interface **GUISetup**
