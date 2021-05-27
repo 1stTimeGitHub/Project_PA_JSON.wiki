@@ -20,3 +20,6 @@ O modelo suporta uma forma de instanciação padrão para:
 * Enumerados
 
 # Como desenvolver plugins para o visualizador
+Existem dois tipos de plugins possíveis:
+* Apresentação
+* Ação
