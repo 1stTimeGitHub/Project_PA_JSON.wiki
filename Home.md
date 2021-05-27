@@ -10,6 +10,6 @@ A classe **JSONManager** é uma classe central que armazena em memória ficheiro
 
 A classe **JSONSerializer** permite que um **JSONComponent** seja serializado, através do método **serialize()**, que retorna uma **String** com o conteúdo do ficheiro serializado. O conteúdo do ficheiro serializado é armazenado, podendo este de seguida ser escrito para um ficheiro através do método **writeToFile()**. A classe **JSONSerializer** pode ser reutilizada, para isto, após efetuar uma serialização é necessário chamar a função **flush()** de modo a apagar o conteúdo da ultima serialização que se encontra armazenado.
 
-
+A classe **JSONInstantiator**
 
 
