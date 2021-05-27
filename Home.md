@@ -29,3 +29,5 @@ O visualizador apenas permite a utilização de um plugin de apresentação em s
 Para o desenvolvimento de um plugin de apresentação, a classe a ser desenvolvida deve de implementar a interface **GUISetup**. As propriedades introduzidas pela interface implementada serão utilizadas pela **GUI** para apresentar a GUI. O método **setup()** é utilizado para a **GUI** injetar o **JSONComponent**, a ser visualizado, na classe e também permite que seja executada lógica necessária para o processo.
 
 Para o desenvolvimento de um plugin de ação, a classe a ser desenvolvida deve de implementar a interface **Action**. A propriedade **name** será utilizada pela **GUI** como nome para o botão responsável por dar executar a ação. A função **execute** contém a lógica que a ação deve de realizar.
+
+Para lançar a **GUI** utilizando os plugins desejados deve ser utilizado o ficheiro **configuration.properties**. No caso dos plugins de apresentação (relembra-se que só é permitido ser utilizado um de cada vez) deve ser escrito no ficheiro **GUI.guiSetup=** e após o **=** deve ser escrito o nome da classe do plugin que se deseja lançar.
